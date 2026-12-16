@@ -8,10 +8,12 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+    "aiosmtplib>=5.1.0",
     "aiosqlite>=0.22.1",
     "alembic>=1.20.1",
     "fastapi[standard]>=0.142.2",
     "greenlet>=3.3.0",
+    "pillow>=12.1.1",
     "psycopg[binary]>=3.3.10",
     "pwdlib[argon2]>=0.4.2",
     "pydantic-settings>=2.15.0",
